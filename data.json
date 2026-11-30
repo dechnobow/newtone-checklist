@@ -1,5 +1,50 @@
 [
   {
+    "date": "2026-11-29",
+    "category": "new",
+    "records": [
+      {
+        "id": "0120361",
+        "artist": "TyTo（Tadashi Yabe, Tetsuo Onozuka ）",
+        "title": "To Different",
+        "label": "all form",
+        "format": "2LP",
+        "genre": "",
+        "img": "https://www.newtone-records.com/pic/26/11_25/n_t0120361.jpg?1795614106",
+        "url": "https://newtone-records.com/product/0120361",
+        "used": false,
+        "preorder": false,
+        "inStock": true
+      },
+      {
+        "id": "0119583",
+        "artist": "Adam Ten & Yamagucci",
+        "title": "Keep Workin' (w/ Radio Slave Remix)",
+        "label": "Rekids",
+        "format": "12inch",
+        "genre": "",
+        "img": "https://www.newtone-records.com/pic/26/09_16/n_t0119583.jpeg?1789561150",
+        "url": "https://newtone-records.com/product/0119583",
+        "used": false,
+        "preorder": false,
+        "inStock": true
+      },
+      {
+        "id": "0120138",
+        "artist": "Emanuele Cisi",
+        "title": "Pharoah's Message Phase II (Joe Claussell rmx) (Didje Doo / WATH rmx)",
+        "label": "Right Tempo Pro",
+        "format": "12inch",
+        "genre": "",
+        "img": "https://www.newtone-records.com/pic/26/10_27/n_t0120138.jpg?1793097401",
+        "url": "https://newtone-records.com/product/0120138",
+        "used": false,
+        "preorder": false,
+        "inStock": true
+      }
+    ]
+  },
+  {
     "date": "2026-11-28",
     "category": "new",
     "records": [
