@@ -1,5 +1,50 @@
 [
   {
+    "date": "2026-12-05",
+    "category": "new",
+    "records": [
+      {
+        "id": "0120585",
+        "artist": "AHNAMUSICA",
+        "title": "Wesing",
+        "label": "Stereofox",
+        "format": "LP",
+        "genre": "",
+        "img": "https://www.newtone-records.com/pic/26/12_02/n_t0120585.jpg?1796187089",
+        "url": "https://newtone-records.com/product/0120585",
+        "used": false,
+        "preorder": false,
+        "inStock": true
+      },
+      {
+        "id": "0120536",
+        "artist": "V.A.",
+        "title": "琉球レジェンダリーウタシャ",
+        "label": "ビクターエンタテインメント",
+        "format": "LP",
+        "genre": "",
+        "img": "https://www.newtone-records.com/pic/26/11_28/n_t0120536.jpeg?1795847082",
+        "url": "https://newtone-records.com/product/0120536",
+        "used": false,
+        "preorder": false,
+        "inStock": true
+      },
+      {
+        "id": "0120535",
+        "artist": "V.A.",
+        "title": "琉球ナーフィングルーヴMORE",
+        "label": "ビクターエンタテインメント",
+        "format": "LP",
+        "genre": "",
+        "img": "https://www.newtone-records.com/pic/26/11_28/n_t0120535.jpg?1795846126",
+        "url": "https://newtone-records.com/product/0120535",
+        "used": false,
+        "preorder": false,
+        "inStock": true
+      }
+    ]
+  },
+  {
     "date": "2026-12-04",
     "category": "new",
     "records": [
