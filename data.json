@@ -989,50 +989,5 @@
         "inStock": true
       }
     ]
-  },
-  {
-    "date": "2026-11-28",
-    "category": "new",
-    "records": [
-      {
-        "id": "0119963",
-        "artist": "Otomo Yoshihide & Ami Yamasaki with Uchinokura Dam Orchestra",
-        "title": "Through Hollow",
-        "label": "Experimental Rooms",
-        "format": "2LP+DL",
-        "genre": "",
-        "img": "https://www.newtone-records.com/pic/26/10_15/n_t0119963.jpg?1792066475",
-        "url": "https://newtone-records.com/product/0119963",
-        "used": false,
-        "preorder": false,
-        "inStock": true
-      },
-      {
-        "id": "0116067",
-        "artist": "Hu Vibrational",
-        "title": "VIbe Ride",
-        "label": "New Dawn",
-        "format": "LP",
-        "genre": "",
-        "img": "https://www.newtone-records.com/pic/25/12_01/n_t0116067.jpg?1764575441",
-        "url": "https://newtone-records.com/product/0116067",
-        "used": false,
-        "preorder": false,
-        "inStock": true
-      },
-      {
-        "id": "0120364",
-        "artist": "Adam Rudolph",
-        "title": "Invisible Threads",
-        "label": "Omni Sound",
-        "format": "LP",
-        "genre": "",
-        "img": "https://www.newtone-records.com/pic/26/11_17/n_t0120364.jpg",
-        "url": "https://newtone-records.com/product/0120364",
-        "used": false,
-        "preorder": false,
-        "inStock": true
-      }
-    ]
   }
 ]
