@@ -1,5 +1,102 @@
 [
   {
+    "date": "2026-12-06",
+    "category": "new",
+    "records": [
+      {
+        "id": "0120361",
+        "artist": "TyTo（Tadashi Yabe, Tetsuo Onozuka ）",
+        "title": "To Different",
+        "label": "all form",
+        "format": "2LP",
+        "genre": "",
+        "img": "https://www.newtone-records.com/pic/26/11_25/n_t0120361.jpg?1795614106",
+        "url": "https://newtone-records.com/product/0120361",
+        "used": false,
+        "preorder": false,
+        "inStock": true
+      },
+      {
+        "id": "0120274",
+        "artist": "Efdemin / .Vril",
+        "title": "Endless / Purge",
+        "label": "Confusion is next to happiness",
+        "format": "12inch",
+        "genre": "",
+        "img": "https://www.newtone-records.com/pic/26/11_06/n_t0120274.jpg",
+        "url": "https://newtone-records.com/product/0120274",
+        "used": false,
+        "preorder": false,
+        "inStock": true
+      },
+      {
+        "id": "0120447",
+        "artist": "Ziggy Zeitgeist x Malik Alston",
+        "title": "The Detroit Sessions",
+        "label": "Energy Exchange Records",
+        "format": "12inch",
+        "genre": "",
+        "img": "https://www.newtone-records.com/pic/26/11_24/n_t0120447.jpg?1795495485",
+        "url": "https://newtone-records.com/product/0120447",
+        "used": false,
+        "preorder": false,
+        "inStock": true
+      },
+      {
+        "id": "0120137",
+        "artist": "milan93 & 9ICK & Mauricesax",
+        "title": "A Garden Between Us",
+        "label": "Last Year At Marienbad",
+        "format": "12inch",
+        "genre": "",
+        "img": "https://www.newtone-records.com/pic/26/10_27/n_t0120137.jpg",
+        "url": "https://newtone-records.com/product/0120137",
+        "used": false,
+        "preorder": false,
+        "inStock": true
+      },
+      {
+        "id": "0116373",
+        "artist": "Alva Noto + Ryuichi Sakamoto",
+        "title": "Revep (reMASTER) (LP) (V.I.R.U.S. series)",
+        "label": "NOTON",
+        "format": "LP",
+        "genre": "",
+        "img": "https://www.newtone-records.com/pic/25/12_16/n_t0116373.jpg",
+        "url": "https://newtone-records.com/product/0116373",
+        "used": false,
+        "preorder": false,
+        "inStock": true
+      },
+      {
+        "id": "0114003",
+        "artist": "Elfenberg",
+        "title": "Ritmo Paradiso (w/ Varhat / Abdul Raeva Remixes)",
+        "label": "Oath",
+        "format": "12inch",
+        "genre": "",
+        "img": "https://www.newtone-records.com/pic/25/05_20/n_t0114003.jpg",
+        "url": "https://newtone-records.com/product/0114003",
+        "used": false,
+        "preorder": false,
+        "inStock": true
+      },
+      {
+        "id": "0119469",
+        "artist": "A Good Christian",
+        "title": "Volume 7",
+        "label": "Surfing In Kansas",
+        "format": "12inch",
+        "genre": "",
+        "img": "https://www.newtone-records.com/pic/26/09_10/n_t0119469.jpg",
+        "url": "https://newtone-records.com/product/0119469",
+        "used": false,
+        "preorder": false,
+        "inStock": true
+      }
+    ]
+  },
+  {
     "date": "2026-12-05",
     "category": "new",
     "records": [
