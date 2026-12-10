@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-09",
+    "category": "new",
+    "records": [
+      {
+        "id": "0119899",
+        "artist": "Garefowl",
+        "title": "Things That Vanish",
+        "label": "AD 93",
+        "format": "LP",
+        "genre": "",
+        "img": "https://www.newtone-records.com/pic/26/10_13/n_t0119899.jpg?1791877622",
+        "url": "https://newtone-records.com/product/0119899",
+        "used": false,
+        "preorder": false,
+        "inStock": false
+      }
+    ]
+  },
+  {
     "date": "2026-12-08",
     "category": "new",
     "records": [
