@@ -1,1 +1,99 @@
-[]
+[
+  {
+    "date": "2026-12-12",
+    "category": "new",
+    "records": [
+      {
+        "id": "0120316",
+        "artist": "Funtown",
+        "title": "Cash Money",
+        "label": "Funtown Records",
+        "format": "12inch",
+        "genre": "",
+        "img": "https://www.newtone-records.com/pic/26/11_12/n_t0120316.jpg?1794505137",
+        "url": "https://newtone-records.com/product/0120316",
+        "used": false,
+        "preorder": false,
+        "inStock": true
+      },
+      {
+        "id": "0119397",
+        "artist": "Jeremiah Chiu",
+        "title": "Edge Conditions (Black Vinyl)",
+        "label": "International Anthem",
+        "format": "LP (Black Vinyl)",
+        "genre": "",
+        "img": "https://www.newtone-records.com/pic/26/09_01/n_t0119397.jpg?1788274442",
+        "url": "https://newtone-records.com/product/0119397",
+        "used": false,
+        "preorder": false,
+        "inStock": true
+      },
+      {
+        "id": "0118626",
+        "artist": "Jeremiah Chiu",
+        "title": "In Electric Time (新ジャケット仕様)",
+        "label": "International Anthem",
+        "format": "LP",
+        "genre": "",
+        "img": "https://www.newtone-records.com/pic/26/09_18/n_t0118626-2.jpg?1789733138",
+        "url": "https://newtone-records.com/product/0118626",
+        "used": false,
+        "preorder": false,
+        "inStock": true
+      },
+      {
+        "id": "0118319",
+        "artist": "SML",
+        "title": "Spontaneous Music Live",
+        "label": "International Anthem",
+        "format": "LP",
+        "genre": "",
+        "img": "https://www.newtone-records.com/pic/26/06_02/n_t0118319.jpg?1780399707",
+        "url": "https://newtone-records.com/product/0118319",
+        "used": false,
+        "preorder": false,
+        "inStock": true
+      },
+      {
+        "id": "0117646",
+        "artist": "Jeff Parker ETA IVtet",
+        "title": "Happy Today",
+        "label": "International Anthem",
+        "format": "LP",
+        "genre": "",
+        "img": "https://www.newtone-records.com/pic/26/04_06/n_t0117646.jpg?1775462280",
+        "url": "https://newtone-records.com/product/0117646",
+        "used": false,
+        "preorder": false,
+        "inStock": false
+      },
+      {
+        "id": "0120579",
+        "artist": "Sorry We Play Vinyl",
+        "title": "Sorry We Play Vinyl 7",
+        "label": "Sorry We Play Vinyl",
+        "format": "12inch",
+        "genre": "",
+        "img": "https://www.newtone-records.com/pic/26/12_04/n_t0120579.jpg?1796388878",
+        "url": "https://newtone-records.com/product/0120579",
+        "used": false,
+        "preorder": false,
+        "inStock": true
+      },
+      {
+        "id": "0120331",
+        "artist": "Rahaan",
+        "title": "MothaFunka Connection",
+        "label": "Typewriter Record Pool",
+        "format": "12inch",
+        "genre": "",
+        "img": "https://www.newtone-records.com/pic/26/12_01/n_t0120331.jpg?1796113189",
+        "url": "https://newtone-records.com/product/0120331",
+        "used": false,
+        "preorder": false,
+        "inStock": true
+      }
+    ]
+  }
+]
