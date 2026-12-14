@@ -1,5 +1,128 @@
 [
   {
+    "date": "2026-12-13",
+    "category": "new",
+    "records": [
+      {
+        "id": "0120648",
+        "artist": "Tour-Maubourg",
+        "title": "It's Time",
+        "label": "Alone Together Records",
+        "format": "12inch",
+        "genre": "",
+        "img": "https://www.newtone-records.com/pic/26/12_13/n_t0120648.jpg",
+        "url": "https://newtone-records.com/product/0120648",
+        "used": false,
+        "preorder": false,
+        "inStock": true
+      },
+      {
+        "id": "0116195",
+        "artist": "Chicago Skyway",
+        "title": "Body Remembers EP",
+        "label": "Calder City Development Corp",
+        "format": "12inch",
+        "genre": "",
+        "img": "https://www.newtone-records.com/pic/26/11_30/n_t0116195.jpg?1796023675",
+        "url": "https://newtone-records.com/product/0116195",
+        "used": false,
+        "preorder": false,
+        "inStock": true
+      },
+      {
+        "id": "0120719",
+        "artist": "TURLCARLY",
+        "title": "LACKINTENSITY",
+        "label": "DOTEI RECORDS",
+        "format": "12inch",
+        "genre": "",
+        "img": "https://www.newtone-records.com/pic/26/12_11/n_t0120719.jpg?1797016545",
+        "url": "https://newtone-records.com/product/0120719",
+        "used": false,
+        "preorder": false,
+        "inStock": true
+      },
+      {
+        "id": "0119400",
+        "artist": "angama",
+        "title": "025420",
+        "label": "Dotei Records",
+        "format": "12inch",
+        "genre": "",
+        "img": "https://www.newtone-records.com/pic/26/09_02/n_t0119400.jpg?1788321745",
+        "url": "https://newtone-records.com/product/0119400",
+        "used": false,
+        "preorder": false,
+        "inStock": true
+      },
+      {
+        "id": "0002889",
+        "artist": "Various - Giegling",
+        "title": "Japan 2026",
+        "label": "GIEGLING",
+        "format": "LP",
+        "genre": "",
+        "img": "https://www.newtone-records.com/pic/26/12_02/n_t0002889.jpeg?1796212849",
+        "url": "https://newtone-records.com/product/0002889",
+        "used": false,
+        "preorder": false,
+        "inStock": true
+      },
+      {
+        "id": "0120675",
+        "artist": "Haruka Katagata",
+        "title": "Rendezvous Point",
+        "label": "Hole And Holland",
+        "format": "CASSETTE",
+        "genre": "",
+        "img": "https://www.newtone-records.com/pic/26/12_08/n_t0120675.jpg?1796713560",
+        "url": "https://newtone-records.com/product/0120675",
+        "used": false,
+        "preorder": false,
+        "inStock": true
+      },
+      {
+        "id": "0120659",
+        "artist": "Obelix",
+        "title": "Lost Tapes II",
+        "label": "Pariter",
+        "format": "12inch",
+        "genre": "",
+        "img": "https://www.newtone-records.com/pic/26/12_07/n_t0120659.jpg?1796630919",
+        "url": "https://newtone-records.com/product/0120659",
+        "used": false,
+        "preorder": false,
+        "inStock": true
+      },
+      {
+        "id": "0120526",
+        "artist": "Sam Goku",
+        "title": "Explorations 04",
+        "label": "Permanent Vacation",
+        "format": "12inch",
+        "genre": "",
+        "img": "https://www.newtone-records.com/pic/26/11_27/n_t0120526.jpg?1795767027",
+        "url": "https://newtone-records.com/product/0120526",
+        "used": false,
+        "preorder": false,
+        "inStock": false
+      },
+      {
+        "id": "0120657",
+        "artist": "Various Artists",
+        "title": "Risks Issues Opportunities IV",
+        "label": "R.i.O.",
+        "format": "LP",
+        "genre": "",
+        "img": "https://www.newtone-records.com/pic/26/12_07/n_t0120657.jpg?1796630612",
+        "url": "https://newtone-records.com/product/0120657",
+        "used": false,
+        "preorder": false,
+        "inStock": true
+      }
+    ]
+  },
+  {
     "date": "2026-12-12",
     "category": "new",
     "records": [
