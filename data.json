@@ -1,5 +1,76 @@
 [
   {
+    "date": "2026-12-19",
+    "category": "new",
+    "records": [
+      {
+        "id": "0120385",
+        "artist": "Lieven Martens / Dolphins into the Future",
+        "title": "The Snake, the Frog and the Argument",
+        "label": "Edições CN",
+        "format": "Cassette",
+        "genre": "",
+        "img": "https://www.newtone-records.com/pic/26/11_18/n_t0120385.jpeg?1794993923",
+        "url": "https://newtone-records.com/product/0120385",
+        "used": false,
+        "preorder": false,
+        "inStock": true
+      },
+      {
+        "id": "0120376",
+        "artist": "Koeosaeme",
+        "title": "Makuhari",
+        "label": "Edições CN",
+        "format": "Cassette",
+        "genre": "",
+        "img": "https://www.newtone-records.com/pic/26/11_17/n_t0120376.jpeg?1794917298",
+        "url": "https://newtone-records.com/product/0120376",
+        "used": false,
+        "preorder": false,
+        "inStock": true
+      },
+      {
+        "id": "0117320",
+        "artist": "JC Leisure Group",
+        "title": "Low Tide, Hi Grypus!",
+        "label": "Edições CN",
+        "format": "CASSETTE",
+        "genre": "",
+        "img": "https://www.newtone-records.com/pic/26/05_22/n_t0117320.jpg?1779448311",
+        "url": "https://newtone-records.com/product/0117320",
+        "used": false,
+        "preorder": false,
+        "inStock": true
+      },
+      {
+        "id": "0120195",
+        "artist": "Fort Romeau",
+        "title": "Sunlight EP",
+        "label": "RAWAX",
+        "format": "12inch",
+        "genre": "",
+        "img": "https://www.newtone-records.com/pic/26/12_09/n_t0120195.jpg?1796810419",
+        "url": "https://newtone-records.com/product/0120195",
+        "used": false,
+        "preorder": false,
+        "inStock": true
+      },
+      {
+        "id": "0120256",
+        "artist": "VA",
+        "title": "Disco Reggae Vol.7",
+        "label": "Stix",
+        "format": "LP",
+        "genre": "",
+        "img": "https://www.newtone-records.com/pic/26/11_05/n_t0120256.jpg?1793879578",
+        "url": "https://newtone-records.com/product/0120256",
+        "used": false,
+        "preorder": false,
+        "inStock": true
+      }
+    ]
+  },
+  {
     "date": "2026-12-18",
     "category": "new",
     "records": [
