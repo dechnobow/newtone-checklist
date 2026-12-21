@@ -1,5 +1,37 @@
 [
   {
+    "date": "2026-12-20",
+    "category": "new",
+    "records": [
+      {
+        "id": "0119791",
+        "artist": "Dott / Rio Kawamoto",
+        "title": "Rrd 30th EP 02",
+        "label": "Realrockdesign",
+        "format": "12inch",
+        "genre": "",
+        "img": "https://www.newtone-records.com/pic/26/10_05/n_t0119791.jpg",
+        "url": "https://newtone-records.com/product/0119791",
+        "used": false,
+        "preorder": false,
+        "inStock": true
+      },
+      {
+        "id": "0120700",
+        "artist": "Franka Oroza, Cold Diamond & Mink",
+        "title": "All True",
+        "label": "Timmion Records",
+        "format": "7inch",
+        "genre": "",
+        "img": "https://www.newtone-records.com/pic/26/12_08/n_t0120700.jpg?1796755827",
+        "url": "https://newtone-records.com/product/0120700",
+        "used": false,
+        "preorder": false,
+        "inStock": true
+      }
+    ]
+  },
+  {
     "date": "2026-12-19",
     "category": "new",
     "records": [
