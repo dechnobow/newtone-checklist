@@ -1,5 +1,50 @@
 [
   {
+    "date": "2026-12-27",
+    "category": "new",
+    "records": [
+      {
+        "id": "0120007",
+        "artist": "Eddie C X Conoley Ospovat",
+        "title": "Rain/ Sky EP",
+        "label": "Disko Universal",
+        "format": "12inch",
+        "genre": "",
+        "img": "https://www.newtone-records.com/pic/26/10_16/n_t0120007.jpg",
+        "url": "https://newtone-records.com/product/0120007",
+        "used": false,
+        "preorder": false,
+        "inStock": true
+      },
+      {
+        "id": "0120332",
+        "artist": "DJ Nature",
+        "title": "Grand Rising",
+        "label": "Love Universal",
+        "format": "12inch",
+        "genre": "",
+        "img": "https://www.newtone-records.com/pic/26/12_01/n_t0120332.jpg?1796113172",
+        "url": "https://newtone-records.com/product/0120332",
+        "used": false,
+        "preorder": false,
+        "inStock": true
+      },
+      {
+        "id": "0119867",
+        "artist": "Point Blank",
+        "title": "EP",
+        "label": "Surplus Enjoyment",
+        "format": "12inc",
+        "genre": "",
+        "img": "https://www.newtone-records.com/pic/26/10_10/n_t0119867.jpg?1791625243",
+        "url": "https://newtone-records.com/product/0119867",
+        "used": false,
+        "preorder": false,
+        "inStock": true
+      }
+    ]
+  },
+  {
     "date": "2026-12-26",
     "category": "new",
     "records": [
