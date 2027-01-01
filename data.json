@@ -1,5 +1,102 @@
 [
   {
+    "date": "2026-12-31",
+    "category": "new",
+    "records": [
+      {
+        "id": "0119659",
+        "artist": "OR",
+        "title": "Music for Empty Stadiums",
+        "label": "AD 93",
+        "format": "2LP",
+        "genre": "",
+        "img": "https://www.newtone-records.com/pic/26/09_22/n_t0119659.jpg?1790071648",
+        "url": "https://newtone-records.com/product/0119659",
+        "used": false,
+        "preorder": false,
+        "inStock": true
+      },
+      {
+        "id": "0120764",
+        "artist": "Various",
+        "title": "Djax-Up-Beats 1990-2005 - The NL Connection EP 2",
+        "label": "Delsin",
+        "format": "12inch",
+        "genre": "",
+        "img": "https://www.newtone-records.com/pic/26/12_15/n_t0120764.jpg?1797322131",
+        "url": "https://newtone-records.com/product/0120764",
+        "used": false,
+        "preorder": false,
+        "inStock": true
+      },
+      {
+        "id": "0120763",
+        "artist": "Various",
+        "title": "Djax-Up-Beats 1990-2005 - The NL Connection EP 1",
+        "label": "Delsin",
+        "format": "12inch",
+        "genre": "",
+        "img": "https://www.newtone-records.com/pic/26/12_15/n_t0120763.jpg?1797322009",
+        "url": "https://newtone-records.com/product/0120763",
+        "used": false,
+        "preorder": false,
+        "inStock": true
+      },
+      {
+        "id": "0120604",
+        "artist": "Sebastiano Carghini",
+        "title": "Active Pulse",
+        "label": "Exploring Records",
+        "format": "12inch",
+        "genre": "",
+        "img": "https://www.newtone-records.com/pic/26/12_25/n_t0120604.jpg?v=1798178196",
+        "url": "https://newtone-records.com/product/0120604",
+        "used": false,
+        "preorder": false,
+        "inStock": false
+      },
+      {
+        "id": "0120074",
+        "artist": "C-Soul",
+        "title": "2 Much Is Never Enough",
+        "label": "Never Enough Records",
+        "format": "12inch",
+        "genre": "",
+        "img": "https://www.newtone-records.com/pic/26/12_16/n_t0120074.jpg?1797407259",
+        "url": "https://newtone-records.com/product/0120074",
+        "used": false,
+        "preorder": false,
+        "inStock": true
+      },
+      {
+        "id": "0120221",
+        "artist": "Maryos Syawish",
+        "title": "Qurmami",
+        "label": "Research",
+        "format": "LP",
+        "genre": "",
+        "img": "https://www.newtone-records.com/pic/26/11_04/n_t0120221.jpg?1793779236",
+        "url": "https://newtone-records.com/product/0120221",
+        "used": false,
+        "preorder": false,
+        "inStock": false
+      },
+      {
+        "id": "0120795",
+        "artist": "Inner Cop Avoidance",
+        "title": "Inner Cop Avoidance 3",
+        "label": "Sagome",
+        "format": "7inch",
+        "genre": "",
+        "img": "https://www.newtone-records.com/pic/26/12_25/n_t0120795.jpg?v=1798178445",
+        "url": "https://newtone-records.com/product/0120795",
+        "used": false,
+        "preorder": false,
+        "inStock": true
+      }
+    ]
+  },
+  {
     "date": "2026-12-30",
     "category": "new",
     "records": [
