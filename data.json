@@ -1,5 +1,115 @@
 [
   {
+    "date": "2027-01-01",
+    "category": "new",
+    "records": [
+      {
+        "id": "0120733",
+        "artist": "100 Hz",
+        "title": "Mila EP",
+        "label": "Bosconi Records",
+        "format": "12inch",
+        "genre": "",
+        "img": "https://www.newtone-records.com/pic/26/12_14/n_t0120733.jpg?1797235329",
+        "url": "https://newtone-records.com/product/0120733",
+        "used": false,
+        "preorder": false,
+        "inStock": true
+      },
+      {
+        "id": "0120732",
+        "artist": "Alex Barbu",
+        "title": "Paths Lead Inward",
+        "label": "Bosconi Records",
+        "format": "12inch",
+        "genre": "",
+        "img": "https://www.newtone-records.com/pic/26/12_14/n_t0120732.jpg?1797235280",
+        "url": "https://newtone-records.com/product/0120732",
+        "used": false,
+        "preorder": false,
+        "inStock": true
+      },
+      {
+        "id": "0120853",
+        "artist": "Eternal Love / Caravan",
+        "title": "Heat Motel",
+        "label": "CWPT",
+        "format": "12inch",
+        "genre": "",
+        "img": "https://www.newtone-records.com/pic/27/01_01/n_t0120853.jpg?v=1798784619",
+        "url": "https://newtone-records.com/product/0120853",
+        "used": false,
+        "preorder": false,
+        "inStock": true
+      },
+      {
+        "id": "0119633",
+        "artist": "Various",
+        "title": "Untitled V",
+        "label": "Exarde",
+        "format": "2x12inch",
+        "genre": "",
+        "img": "https://www.newtone-records.com/pic/26/11_17/n_t0119633.jpg?1794886222",
+        "url": "https://newtone-records.com/product/0119633",
+        "used": false,
+        "preorder": false,
+        "inStock": true
+      },
+      {
+        "id": "0120768",
+        "artist": "Alex Sternbeck",
+        "title": "MP12",
+        "label": "Magic Power",
+        "format": "12inch",
+        "genre": "",
+        "img": "https://www.newtone-records.com/pic/26/12_15/n_t0120768.jpg?1797322970",
+        "url": "https://newtone-records.com/product/0120768",
+        "used": false,
+        "preorder": false,
+        "inStock": true
+      },
+      {
+        "id": "0120714",
+        "artist": "Tv Hill",
+        "title": "ATR!P",
+        "label": "Tv Hill",
+        "format": "12inch",
+        "genre": "",
+        "img": "https://www.newtone-records.com/pic/26/12_21/n_t0120714.jpg?1797843168",
+        "url": "https://newtone-records.com/product/0120714",
+        "used": false,
+        "preorder": false,
+        "inStock": false
+      },
+      {
+        "id": "0120580",
+        "artist": "Fingerman / I Gemin / Chuggin Edits / Osmose",
+        "title": "Funk & Glide EP",
+        "label": "Wax Digits Music",
+        "format": "12inch",
+        "genre": "",
+        "img": "https://www.newtone-records.com/pic/26/12_11/n_t0120580.jpg?1796969067",
+        "url": "https://newtone-records.com/product/0120580",
+        "used": false,
+        "preorder": false,
+        "inStock": true
+      },
+      {
+        "id": "0120739",
+        "artist": "Egomorph",
+        "title": "Green Run",
+        "label": "Wicked Bass",
+        "format": "2x12inch",
+        "genre": "",
+        "img": "https://www.newtone-records.com/pic/26/12_14/n_t0120739.jpg?1797238225",
+        "url": "https://newtone-records.com/product/0120739",
+        "used": false,
+        "preorder": false,
+        "inStock": false
+      }
+    ]
+  },
+  {
     "date": "2026-12-31",
     "category": "new",
     "records": [
